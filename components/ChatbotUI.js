@@ -57,7 +57,7 @@ export default function ChatbotUI() {
   }
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-b from-blue-50 to-white p-6">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-linear-to-b from-blue-50 to-white p-6">
       <h1 className="text-2xl font-bold mb-4">💬 EmoCare Chatbot</h1>
 
       <div className="bg-white shadow-lg rounded-xl w-full max-w-lg p-4 h-[450px] overflow-y-auto mb-4 border border-gray-200">
@@ -80,7 +80,7 @@ export default function ChatbotUI() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="Tell me how you feel..."
-          className="flex-grow border p-2 rounded-lg outline-none focus:ring-2 focus:ring-blue-400"
+          className="grow border p-2 rounded-lg outline-none focus:ring-2 focus:ring-blue-400"
         />
         <button
           onClick={handleSend}
